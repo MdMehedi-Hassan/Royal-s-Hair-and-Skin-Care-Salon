@@ -3,14 +3,14 @@
   <img
     src="images/logo.jpg"
     alt="Royal's"
-    width="100%"
+    width="50%"
   />
 </p>
 
 <h1 align="center">Royal's – Hair & Skin Care Salon</h1>
 
 <p align="center">
-  A responsive and modern website for **Royal's Salon**, built with **HTML5** and **TailwindCSS**.  
+  A responsive and modern website for Royal's Salon, built with HTML5 and TailwindCSS. </br>
   The site showcases services, team members, founder details, and provides quick contact information. 
 </p>
  
