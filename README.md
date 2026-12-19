@@ -1,7 +1,19 @@
-# Royal's – Hair & Skin Care Salon
 
-A responsive and modern website for **Royal's Salon**, built with **HTML5** and **TailwindCSS**.  
-The site showcases services, team members, founder details, and provides quick contact information.  
+<p align="center">
+  <img
+    src="images/logo.jpg"
+    alt="Royal's"
+    width="100%"
+  />
+</p>
+
+<h1 align="center">Royal's – Hair & Skin Care Salon</h1>
+
+<p align="center">
+  A responsive and modern website for **Royal's Salon**, built with **HTML5** and **TailwindCSS**.  
+  The site showcases services, team members, founder details, and provides quick contact information. 
+</p>
+ 
 
 ## 🚀 Features
 - 🎨 **Responsive Design** – works seamlessly on desktop and mobile  
